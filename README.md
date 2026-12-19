@@ -157,7 +157,7 @@ instalación ni nada que compilar.
 
 `.github/workflows/static.yml` se ejecuta en **cada push a `main`** (y
 manualmente vía `workflow_dispatch`): sube el repositorio tal cual como
-artefacto de Pages y lo publica con `actions/deploy-pages@v4`. No hay fase
+artefacto de Pages y lo publica con `actions/deploy-pages@v5`. No hay fase
 de build; la única configuración es tener Pages servido «from GitHub
 Actions».
 
